@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{1b3dffcd-0f97-42e4-90a5-2d7f1d65866e}") = "infUserBackup", "infUserBackup.vcxproj", "{c78400f3-3446-4227-a760-8e22fbd8769f}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{c78400f3-3446-4227-a760-8e22fbd8769f}.Debug|x64.ActiveCfg = Debug|x64
+		{c78400f3-3446-4227-a760-8e22fbd8769f}.Debug|x64.Build.0 = Debug|x64
+		{c78400f3-3446-4227-a760-8e22fbd8769f}.Debug|x86.ActiveCfg = Debug|Win32
+		{c78400f3-3446-4227-a760-8e22fbd8769f}.Debug|x86.Build.0 = Debug|Win32
+		{c78400f3-3446-4227-a760-8e22fbd8769f}.Release|x64.ActiveCfg = Release|x64
+		{c78400f3-3446-4227-a760-8e22fbd8769f}.Release|x64.Build.0 = Release|x64
+		{c78400f3-3446-4227-a760-8e22fbd8769f}.Release|x86.ActiveCfg = Release|Win32
+		{c78400f3-3446-4227-a760-8e22fbd8769f}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {189bd234-c773-49e9-b598-2b61f2dd316a}
+	EndGlobalSection
+EndGlobal
